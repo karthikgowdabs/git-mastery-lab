@@ -1,0 +1,55 @@
+SUPPLY CHAIN INTELLIGENCE AND DECLINE DETECTION ANASYSIS SYSTEM
+📘 1. System Overview
+The developed system is a Supply Chain Intelligence Platform designed to analyze product-level sales data and support business decision-making. Unlike traditional dashboards that only display historical data, this system integrates multiple layers of intelligence including descriptive, diagnostic, predictive, and prescriptive analytics. It not only identifies what has happened but also explains why it happened, predicts future outcomes, and recommends actions. The goal is to transform raw data into actionable insights that reduce response time and improve operational efficiency.
+________________________________________
+🧱 2. Technologies Used
+The system is implemented using Python as the core programming language due to its strong ecosystem for data analysis and machine learning. The primary data manipulation is handled using Pandas, which allows efficient handling of structured datasets through grouping, filtering, and transformation operations. NumPy is used for numerical computations and statistical operations required in feature engineering and synthetic data generation.
+For visualization, Plotly is used to create interactive and dynamic charts such as time-series plots and 3D scatter plots. This enhances user experience compared to static graphs. The user interface is built using Streamlit, which enables rapid development of web-based dashboards without requiring frontend frameworks.
+For predictive modeling, Facebook Prophet is used as the time-series forecasting model. It is chosen because it effectively handles trend and seasonality with minimal configuration. Scikit-learn, specifically the Isolation Forest algorithm, is used for anomaly detection due to its ability to identify outliers in an unsupervised manner.
+For report generation, ReportLab is used to create structured PDF reports, while Kaleido is used to convert Plotly charts into images that can be embedded into the reports.
+________________________________________
+🧱 3. Data Processing Pipeline
+The system follows a modular pipeline architecture that processes data in multiple stages. Initially, the dataset is loaded either from a predefined file path or through user upload. Once loaded, the system performs schema validation to ensure that all required columns such as product ID, date, sales, and price are present and correctly formatted.
+After validation, the data undergoes cleaning where missing values are handled and incorrect data types are corrected. Optional fields such as inventory levels or marketing spend are filled with default values if absent. This ensures consistency and prevents runtime errors in later stages.
+The next stage is feature engineering, where additional attributes are created to capture trends and patterns. Rolling averages such as 3-month and 6-month sales are computed to smooth out fluctuations. Percentage change features are also calculated to identify sudden variations in sales, price, and ratings.
+Following feature engineering, the system performs analytical computations including decline detection, cause analysis, KPI aggregation, and anomaly detection. The processed data is then passed to the visualization and reporting layers.
+________________________________________
+📉 4. Decline Detection and Cause Analysis
+The system detects product decline by identifying a peak in sales followed by a sustained drop beyond a specified threshold. This decline must persist for a defined number of months to be considered significant. This approach ensures that temporary fluctuations are not misclassified as decline.
+Once a decline is detected, the system performs root cause analysis by evaluating various contributing factors such as price changes, rating drops, trend index variations, and stock availability. Based on these factors, the system identifies a primary cause along with supporting reasons. This helps in understanding not just that a problem exists, but why it exists.
+________________________________________
+📊 5. KPI Computation
+The system computes key performance indicators (KPIs) for each product to enable comparative analysis. These include average monthly sales, sales volatility, average price, and overall sales growth. Sales volatility is calculated using standard deviation, which helps in identifying unstable products. These KPIs provide a summarized view of product performance and are also used in risk assessment and decision-making.
+________________________________________
+📈 6. Forecasting System
+The forecasting module uses the Prophet model to predict future sales trends based on historical data. The data is first transformed into the required format with date and sales columns renamed appropriately. To improve model performance, normalization is applied so that each product’s data is scaled relative to its own distribution.
+The model incorporates trend and seasonality components, allowing it to capture recurring patterns in the data. The output includes predicted values along with upper and lower confidence bounds. Based on the predicted trend, the system generates insights indicating whether the product is expected to grow, decline, or remain stable in the future.
+________________________________________
+⚙️ 7. Price Simulation Module
+The price simulation module allows users to test the impact of pricing decisions on sales performance. It is based on the concept of price elasticity, which describes how demand changes with price. The system estimates future sales using a mathematical relationship between price change and sales change.
+When the user adjusts the price using a slider, the system dynamically calculates the expected change in sales. This enables users to evaluate potential strategies before implementing them in real-world scenarios. The simulation transforms the system from a passive analysis tool into an active decision-support system.
+________________________________________
+🚨 8. Risk Assessment System
+The risk assessment module combines multiple factors to determine the overall risk level of a product. These factors include whether a decline has been detected, whether anomalies are present, and whether the product exhibits high sales volatility. Additionally, the system incorporates the impact of price simulation into the risk score.
+The risk score is categorized into low, moderate, and high levels, providing a quick and intuitive understanding of product health. By integrating simulation results, the risk becomes dynamic and responsive to user decisions, making it more practical for real-world applications.
+________________________________________
+🧠 9. Recommendation Engine
+The system includes a rule-based recommendation engine that generates actionable insights based on identified causes and KPIs. For example, if a decline is caused by a drop in ratings, the system recommends improving product quality. If stockouts are detected, it suggests improving inventory management.
+Although the recommendation system is not based on machine learning, it is designed to be reliable, interpretable, and easy to extend. This ensures that the suggestions are consistent and understandable to users.
+________________________________________
+📄 10. Reporting System
+The reporting module generates structured PDF reports based on user interactions. Unlike static reports, this system captures the context of user analysis, including selected products, forecast results, and comparisons. The reports include charts, KPI summaries, risk levels, and recommendations.
+Charts are embedded into the report by converting Plotly visualizations into images using Kaleido. The report also includes an automatically generated summary that describes the key insights in a human-readable format. This makes the output suitable for business stakeholders.
+________________________________________
+🧠 11. System Strengths
+The system demonstrates several strengths including a modular architecture, integration of multiple analytical layers, and strong user interaction capabilities. It goes beyond basic visualization by incorporating forecasting, anomaly detection, simulation, and reporting into a single platform. This makes it both technically robust and practically useful.
+________________________________________
+🚨 12. Limitations
+Despite its capabilities, the system has certain limitations. The recommendation engine is rule-based and does not adapt dynamically like an AI-driven system. The forecasting model relies solely on historical data and does not incorporate external factors such as market conditions. Additionally, the system does not support real-time data processing, which limits its applicability in highly dynamic environments.
+________________________________________
+🚀 13. Future Enhancements
+Future improvements can include integrating large language models for intelligent recommendations, incorporating real-time data streaming, and using advanced machine learning models such as LSTM for improved forecasting accuracy. Geospatial analysis can also be added to identify regional trends and logistics issues.
+________________________________________
+🎯 Final Summary
+The system successfully transforms raw supply chain data into actionable business insights by combining data processing, machine learning, and interactive decision tools. It provides a comprehensive solution that enables organizations to move from reactive analysis to proactive decision-making.
+
