@@ -26,9 +26,3 @@ stash
 cherry-pick
 interactive rebase
 
-Useful controls --> Inside that screen:
-q → quit
-space → next page
-b → previous page
-/word → search
-n → next search result
