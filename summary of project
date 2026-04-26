@@ -1,8 +1,7 @@
 SUPPLY CHAIN INTELLIGENCE AND DECLINE DETECTION ANALYSIS SYSTEM
 📘 1. System Overview
 The developed system is a Supply Chain Intelligence Platform designed to analyze product-level sales data and support business decision-making. Unlike traditional dashboards that only display historical data, this system integrates multiple layers of intelligence including descriptive, diagnostic, predictive, and prescriptive analytics. It not only identifies what has happened but also explains why it happened, predicts future outcomes, and recommends actions. The goal is to transform raw data into actionable insights that reduce response time and improve operational efficiency.
-try to change something that o s not inthe file so that u could answers well in the interview.
-
+try to change something that o s not in the file so that u could answers well in the interview.
 
 🧱 2. Technologies Used
 The system is implemented using Python as the core programming language due to its strong ecosystem for data analysis and machine learning. The primary data manipulation is handled using Pandas, which allows efficient handling of structured datasets through grouping, filtering, and transformation operations. NumPy is used for numerical computations and statistical operations required in feature engineering and synthetic data generation.
